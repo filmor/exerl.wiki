@@ -1,5 +1,3 @@
-# Status
-
 ## Runtime
 
 Allow using Elixir in Erlang without starting via `elixir` or `iex`
