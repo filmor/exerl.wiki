@@ -11,9 +11,9 @@ Allow using Elixir in Erlang without starting via `elixir` or `iex`
 
 Allows using a precompiled Elixir release as a dependency
 
-- [ ] Download
-  - [x] To global shared directory (`~/.local/share/exerl`)
-  - [ ] To rebar3 cache directory
+- [x] Download
+  - [ ] To global shared directory (`~/.local/share/exerl`)
+  - [x] To rebar3 cache directory
 - [x] Copy applications from there to the build directory
 - [ ] Dependency tracking (s.t. depending on `mix` is enough to pull in `elixir` and `logger`)
 - [ ] Version handling
@@ -21,7 +21,6 @@ Allows using a precompiled Elixir release as a dependency
   - [ ] Partial (1.14)
 - [ ] Use installed Elixir if available
 - [ ] Locking
-- [ ] Download
 
 ## Compiler
 
